@@ -2,7 +2,7 @@
 
 Check whether a chosen set of Python wheels would claim the same installation paths.
 
-[![Tests](https://github.com/anishpentyala/wheelpaths/actions/workflows/tests.yml/badge.svg)](https://github.com/anishpentyala/wheelpaths/actions)
+[![Tests](https://github.com/zq9hlt0/wheelpaths/actions/workflows/tests.yml/badge.svg)](https://github.com/zq9hlt0/wheelpaths/actions)
 
 ## Quickstart
 
